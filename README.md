@@ -1,7 +1,14 @@
-<img width="740" height="auto" alt="image" src="https://github.com/user-attachments/assets/27a824d4-a3d7-4782-bbef-0da14fe6eb60" />
+
+Photos taken on Halloween!! （*^_^*）
+<P align="center">
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/133b718d-03cc-41e0-95e5-31bb1fccfab2" />
 
 <p align="center">
-<img width="250" height="auto" alt="image" src="https://github.com/user-attachments/assets/b113cca9-aa03-4ae2-a8e0-1f367b7940f8" />
+aww cute deer I saw ^
 
-<img width="740" height="auto" alt="image" src="https://github.com/user-attachments/assets/88db8385-1f30-43c7-a49c-4e79b723e887" />
+<p align="center"> 
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/0a9cd022-2079-43b7-8a9e-32f66ea887d1" />
+
+<p align="center"> 
+very silly murther goat ^
 
