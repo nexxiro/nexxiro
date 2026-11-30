@@ -1,14 +1,7 @@
+<img width="1250" height="356" alt="image" src="https://github.com/user-attachments/assets/1ea3a7cc-79e0-4a71-a141-6c021c900b22" />
 
-Photos taken on Halloween!! （*^_^*）
-<P align="center">
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/133b718d-03cc-41e0-95e5-31bb1fccfab2" />
+<p align="left">
+<img width="150" height="auto" alt="image" src="https://github.com/user-attachments/assets/4be0455e-1275-4ec7-b559-b815c71cecee" /> WIP:-:
+  
 
-<p align="center">
-aww cute deer I saw ^
-
-<p align="center"> 
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/0a9cd022-2079-43b7-8a9e-32f66ea887d1" />
-
-<p align="center"> 
-very silly murther goat ^
-
+<img width="1250" height="auto" alt="image" src="https://github.com/user-attachments/assets/4d8783d3-b99e-44d9-ad8b-8503f96c728c" />
