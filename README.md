@@ -9,7 +9,7 @@
   <img width="1399" height="auto" alt="image" src="https://github.com/user-attachments/assets/b616a3d9-4d76-4755-94dc-ff081d0bc755" />
 
 <p align="center">
-<img width="1000" height="auto" alt="87" src="https://github.com/user-attachments/assets/177dc856-7936-46b4-b1d3-755c6255eede" />
+<img width="800" height="auto" alt="87" src="https://github.com/user-attachments/assets/177dc856-7936-46b4-b1d3-755c6255eede" />
 
 
 <img width="1250" height="auto" alt="image" src="https://github.com/user-attachments/assets/09ad641c-aa03-4a97-ac74-44f6205ff1bd" />
