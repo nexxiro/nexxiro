@@ -5,6 +5,9 @@
 <p align="right">
 <img width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/7fb09bd5-f31a-463b-b285-91f25d86c2aa" />
 
+<p align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F3CC86&width=435&lines=Dr.+Dr.+feel+good;Come+make+me+feel+real+good;Strap+me+down+into+my+chair;I've+been+feelin'+real+bad" alt="Typing SVG" /></a>
+
 
   <img width="1399" height="auto" alt="image" src="https://github.com/user-attachments/assets/b616a3d9-4d76-4755-94dc-ff081d0bc755" />
 
